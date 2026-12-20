@@ -6,9 +6,9 @@
 <img src="https://i.redd.it/563hmpti618d1.gif" alt="Talhaaaaaaa Header Banner" width="100%">
 
 <!-- Typing animation -->
-<a href="https://git.io/typing-svg">
+<!-- <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B3A369&center=true&vCenter=true&multiline=false&width=640&lines=Building+scalable+software+🚀;CS+@+Georgia+Tech+🐝;Always+learning%2C+always+shipping+⚡" alt="Typing SVG" />
-</a>
+</a> -->
 
 <br/>
 
@@ -105,7 +105,7 @@ I'm always up for chatting about **software, startups, system design, or Tech fo
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=B3A369&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!+🐝;Go+Jackets!+🏈;git+commit+-m+%22.%22" alt="footer typing" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=B3A369&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!+🐝;Go+Jackets!+🏈;git+commit+-m+%22.%22" alt="footer typing" /> -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B3A369,100:003057&height=120&section=footer" width="100%" alt="footer" />
 
